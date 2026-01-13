@@ -1,0 +1,21 @@
+2026-01-13 01:58:35,692 - INFO - === 任务初始化: mission_20260113_015835 ===
+2026-01-13 01:58:35,692 - INFO - 数据存储路径: VLN_airsim/mission_20260113_015835
+2026-01-13 01:58:53,428 - INFO - 收到任务: 起飞，往前飞，找到前面的第二辆汽车
+2026-01-13 01:58:53,429 - INFO - 正在分析任务指令，提取目标关键词...
+2026-01-13 01:58:53,885 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 01:59:30,720 - INFO - 自动提取的目标关键词: ['car', 'vehicle']
+2026-01-13 01:59:30,720 - INFO - === Loop 1 ===
+2026-01-13 01:59:30,729 - INFO - --- [Step 1: 视觉感知] ---
+2026-01-13 01:59:33,652 - INFO - 观测结果: ['name=street scene, dist=45.69m, angle=-0.0°', 'name=car, dist=14.26m, angle=-9.3°', 'name=fire truck, dist=14.23m, angle=-9.0°', 'name=string, dist=16360.00m, angle=-19.4°']
+2026-01-13 01:59:33,681 - INFO - 目标锁定 (匹配 ['car', 'vehicle']): 14.26m
+2026-01-13 01:59:33,800 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:00:57,648 - INFO - 执行代码:
+aw.takeoff()
+aw.fly_by_angle_distance(-9.0, 14.23)
+2026-01-13 02:01:16,487 - INFO - 执行完毕
+2026-01-13 02:01:16,493 - INFO - === Loop 2 ===
+2026-01-13 02:01:16,501 - INFO - --- [Step 2: 视觉感知] ---
+2026-01-13 02:01:18,745 - INFO - 观测结果: ['name=street scene, dist=16352.00m, angle=-1.4°', 'name=car, dist=15.99m, angle=-37.7°', 'name=car, dist=19.11m, angle=0.0°', 'name=image, dist=16352.00m, angle=-1.4°', 'name=car, dist=2.57m, angle=55.3°', 'name=cardboard box, dist=2.57m, angle=55.3°', 'name=spire, dist=37.12m, angle=45.9°', 'name=car, dist=16.75m, angle=-0.0°', 'name=spire, dist=28.89m, angle=41.7°', 'name=car, dist=15.99m, angle=-37.7°']
+2026-01-13 02:01:18,752 - INFO - 目标锁定 (匹配 ['car', 'vehicle']): 2.57m
+2026-01-13 02:01:19,020 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:01:39,788 - INFO - 用户终止任务

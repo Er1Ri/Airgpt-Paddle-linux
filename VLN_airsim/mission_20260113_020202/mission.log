@@ -1,0 +1,12 @@
+2026-01-13 02:02:02,572 - INFO - === 任务初始化: mission_20260113_020202 ===
+2026-01-13 02:02:02,572 - INFO - 数据存储路径: VLN_airsim/mission_20260113_020202
+2026-01-13 02:02:34,631 - INFO - 收到任务: 起飞，向前飞，找到右边的一个fire truck
+2026-01-13 02:02:34,632 - INFO - 正在分析任务指令，提取目标关键词...
+2026-01-13 02:02:35,095 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:02:57,347 - INFO - 自动提取的目标关键词: ['fire truck', 'truck', 'vehicle', 'fire engine']
+2026-01-13 02:02:57,347 - INFO - === Loop 1 ===
+2026-01-13 02:02:57,358 - INFO - --- [Step 1: 视觉感知] ---
+2026-01-13 02:03:00,321 - INFO - 观测结果: ['name=car, dist=14.23m, angle=-9.0°', 'name=street scene, dist=45.69m, angle=-0.0°', 'name=fire truck, dist=14.23m, angle=-9.0°', 'name=string, dist=16360.00m, angle=-19.4°']
+2026-01-13 02:03:00,325 - INFO - 目标锁定 (匹配 ['fire truck', 'truck', 'vehicle', 'fire engine']): 14.23m
+2026-01-13 02:03:00,428 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:04:12,872 - INFO - 用户终止任务

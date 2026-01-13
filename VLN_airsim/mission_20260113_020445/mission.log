@@ -1,0 +1,147 @@
+2026-01-13 02:04:45,533 - INFO - === 任务初始化: mission_20260113_020445 ===
+2026-01-13 02:04:45,533 - INFO - 数据存储路径: VLN_airsim/mission_20260113_020445
+2026-01-13 02:05:12,952 - INFO - 收到任务: 向前飞，找到右边的fire truck
+2026-01-13 02:05:12,952 - INFO - 正在分析任务指令，提取目标关键词...
+2026-01-13 02:05:13,441 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:05:14,502 - INFO - 自动提取的目标关键词: ['fire truck', 'truck', 'vehicle']
+2026-01-13 02:05:14,502 - INFO - === Loop 1 ===
+2026-01-13 02:05:14,539 - INFO - --- [Step 1: 视觉感知] ---
+2026-01-13 02:05:17,718 - INFO - 观测结果: ['name=car, dist=14.23m, angle=-9.0°', 'name=street scene, dist=45.69m, angle=-0.0°', 'name=road, dist=0.62m, angle=-0.0°', 'name=fire truck, dist=14.23m, angle=-9.0°']
+2026-01-13 02:05:17,724 - INFO - 目标锁定 (匹配 ['fire truck', 'truck', 'vehicle']): 14.23m
+2026-01-13 02:05:17,836 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:05:19,689 - INFO - 执行代码:
+aw.takeoff()
+aw.fly_by_angle_distance(0, 10)
+aw.turn(90)
+aw.fly_by_angle_distance(0, 5)
+2026-01-13 02:05:43,545 - INFO - 执行完毕
+2026-01-13 02:05:43,548 - INFO - === Loop 2 ===
+2026-01-13 02:05:43,555 - INFO - --- [Step 2: 视觉感知] ---
+2026-01-13 02:05:45,856 - INFO - 观测结果: ['name=taxi, dist=6.29m, angle=0.0°', 'name=man, dist=3.94m, angle=-33.7°', 'name=car, dist=6.29m, angle=0.0°', 'name=gas station, dist=13.97m, angle=0.0°']
+2026-01-13 02:05:45,863 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:05:46,108 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:05:47,394 - INFO - 执行代码:
+aw.turn(30)
+2026-01-13 02:05:49,382 - INFO - 执行完毕
+2026-01-13 02:05:49,384 - INFO - === Loop 3 ===
+2026-01-13 02:05:49,390 - INFO - --- [Step 3: 视觉感知] ---
+2026-01-13 02:05:51,678 - INFO - 观测结果: ['name=taxi, dist=5.88m, angle=-18.0°', 'name=car, dist=5.88m, angle=-18.0°', 'name=gas station, dist=9.23m, angle=-0.0°']
+2026-01-13 02:05:51,685 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:05:51,776 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:05:53,379 - INFO - 执行代码:
+aw.turn(30)
+2026-01-13 02:05:55,424 - INFO - 执行完毕
+2026-01-13 02:05:55,427 - INFO - === Loop 4 ===
+2026-01-13 02:05:55,436 - INFO - --- [Step 4: 视觉感知] ---
+2026-01-13 02:05:57,724 - INFO - 观测结果: ['name=street corner, dist=18.41m, angle=-0.0°', 'name=taxi, dist=6.23m, angle=-35.0°', 'name=car, dist=6.23m, angle=-35.0°', 'name=gas station, dist=16352.00m, angle=-72.0°', 'name=street scene, dist=18.41m, angle=-0.0°', 'name=gas, dist=9.31m, angle=-0.0°']
+2026-01-13 02:05:57,730 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:05:57,826 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:05:59,420 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:01,466 - INFO - 执行完毕
+2026-01-13 02:06:01,468 - INFO - === Loop 5 ===
+2026-01-13 02:06:01,474 - INFO - --- [Step 5: 视觉感知] ---
+2026-01-13 02:06:03,751 - INFO - 观测结果: ['name=person, dist=5.84m, angle=20.3°', 'name=street scene, dist=10.45m, angle=-0.0°', 'name=bus stop, dist=17.84m, angle=30.9°', 'name=pavement, dist=4.45m, angle=-0.0°', 'name=car, dist=17.84m, angle=30.9°', 'name=person, dist=5.66m, angle=-27.4°']
+2026-01-13 02:06:03,758 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:03,874 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:05,667 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:07,712 - INFO - 执行完毕
+2026-01-13 02:06:07,715 - INFO - === Loop 6 ===
+2026-01-13 02:06:07,723 - INFO - --- [Step 6: 视觉感知] ---
+2026-01-13 02:06:10,063 - INFO - 观测结果: ['name=woman, dist=5.82m, angle=-10.1°', 'name=street scene, dist=20.45m, angle=-0.0°', 'name=person, dist=5.82m, angle=-10.1°', 'name=woman, dist=5.82m, angle=-10.1°', 'name=woman, dist=10.34m, angle=-29.2°', 'name=car, dist=16.08m, angle=39.5°', 'name=car, dist=12.24m, angle=-40.4°', 'name=car, dist=17.73m, angle=0.0°', 'name=person, dist=10.31m, angle=-28.7°', 'name=woman, dist=10.34m, angle=-29.2°']
+2026-01-13 02:06:10,068 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:10,159 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:11,605 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:13,651 - INFO - 执行完毕
+2026-01-13 02:06:13,654 - INFO - === Loop 7 ===
+2026-01-13 02:06:13,662 - INFO - --- [Step 7: 视觉感知] ---
+2026-01-13 02:06:16,071 - INFO - 观测结果: ['name=street scene, dist=35.06m, angle=-0.0°', 'name=person, dist=5.93m, angle=-39.5°', 'name=woman, dist=5.92m, angle=-39.4°', 'name=car, dist=15.80m, angle=11.1°', 'name=woman, dist=5.93m, angle=-39.5°', 'name=building, dist=33.34m, angle=-9.9°', 'name=car, dist=17.75m, angle=-23.1°', 'name=building, dist=33.44m, angle=-7.8°', 'name=street, dist=35.06m, angle=-0.0°']
+2026-01-13 02:06:16,077 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:16,171 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:17,954 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:20,000 - INFO - 执行完毕
+2026-01-13 02:06:20,003 - INFO - === Loop 8 ===
+2026-01-13 02:06:20,010 - INFO - --- [Step 8: 视觉感知] ---
+2026-01-13 02:06:22,389 - INFO - 观测结果: ['name=street scene, dist=28.36m, angle=-35.9°', 'name=street, dist=28.36m, angle=-35.9°', 'name=building, dist=33.59m, angle=-33.1°', 'name=car, dist=15.70m, angle=18.6°', 'name=traffic light, dist=15.17m, angle=-0.0°', 'name=car, dist=15.81m, angle=-15.9°']
+2026-01-13 02:06:22,394 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:22,496 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:24,197 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:26,247 - INFO - 执行完毕
+2026-01-13 02:06:26,249 - INFO - === Loop 9 ===
+2026-01-13 02:06:26,255 - INFO - --- [Step 9: 视觉感知] ---
+2026-01-13 02:06:28,719 - INFO - 观测结果: ['name=street scene, dist=21.78m, angle=-0.0°', 'name=car, dist=8.02m, angle=31.2°', 'name=building, dist=22.20m, angle=14.3°', 'name=street, dist=21.78m, angle=-0.0°']
+2026-01-13 02:06:28,724 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:28,834 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:30,653 - INFO - 执行代码:
+# 向前飞，搜索右边的fire truck
+aw.turn(30)
+2026-01-13 02:06:32,699 - INFO - 执行完毕
+2026-01-13 02:06:32,701 - INFO - === Loop 10 ===
+2026-01-13 02:06:32,708 - INFO - --- [Step 10: 视觉感知] ---
+2026-01-13 02:06:35,060 - INFO - 观测结果: ['name=street scene, dist=33.03m, angle=-1.1°', 'name=car, dist=7.85m, angle=5.4°', 'name=road, dist=4.67m, angle=-0.0°', 'name=building, dist=31.66m, angle=-23.5°', 'name=city street, dist=4.71m, angle=-0.0°']
+2026-01-13 02:06:35,066 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:35,183 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:36,598 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:38,637 - INFO - 执行完毕
+2026-01-13 02:06:38,639 - INFO - === Loop 11 ===
+2026-01-13 02:06:38,648 - INFO - --- [Step 11: 视觉感知] ---
+2026-01-13 02:06:41,015 - INFO - 观测结果: ['name=car, dist=7.69m, angle=-29.4°', 'name=street scene, dist=59.66m, angle=-16.8°', 'name=person, dist=3.67m, angle=25.3°']
+2026-01-13 02:06:41,021 - INFO - 目标丢失! 上次距离: 14.23m
+2026-01-13 02:06:41,120 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:42,463 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:06:44,480 - INFO - 执行完毕
+2026-01-13 02:06:44,482 - INFO - === Loop 12 ===
+2026-01-13 02:06:44,490 - INFO - --- [Step 12: 视觉感知] ---
+2026-01-13 02:06:46,880 - INFO - 观测结果: ['name=fire truck, dist=19.30m, angle=33.2°', 'name=street scene, dist=44.34m, angle=-0.0°', 'name=girl, dist=3.65m, angle=-15.8°', 'name=person, dist=3.65m, angle=-15.8°', 'name=woman, dist=3.65m, angle=-15.8°']
+2026-01-13 02:06:46,886 - INFO - 目标锁定 (匹配 ['fire truck', 'truck', 'vehicle']): 19.30m
+2026-01-13 02:06:46,989 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:06:54,307 - INFO - 执行代码:
+# 计算需要飞行的距离和角度
+target_distance = 19.30  # 目标距离
+target_angle = 33.2      # 目标角度（度）
+
+# 限制飞行距离不超过5秒的路程
+# 假设无人机速度为5m/s，5秒最大飞行距离为25米
+max_distance = 25.0
+fly_distance = min(target_distance, max_distance)
+
+# 使用fly_by_angle_distance接近目标
+aw.fly_by_angle_distance(target_angle, fly_distance)
+2026-01-13 02:07:20,826 - INFO - 执行完毕
+2026-01-13 02:07:20,829 - INFO - === Loop 13 ===
+2026-01-13 02:07:20,837 - INFO - --- [Step 13: 视觉感知] ---
+2026-01-13 02:07:23,091 - INFO - 观测结果: ['name=balustrade, dist=3.13m, angle=33.5°', 'name=floor, dist=1.49m, angle=0.0°', 'name=floor, dist=3.13m, angle=33.3°', 'name=stair stairwell, dist=1.49m, angle=0.0°', 'name=stair stairwell, dist=3.13m, angle=33.5°', 'name=stair stairwell, dist=1.19m, angle=0.0°', 'name=stair stairwell, dist=1.70m, angle=0.0°']
+2026-01-13 02:07:23,097 - INFO - 目标丢失! 上次距离: 19.30m
+2026-01-13 02:07:23,376 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:07:25,027 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:07:26,973 - INFO - 执行完毕
+2026-01-13 02:07:26,975 - INFO - === Loop 14 ===
+2026-01-13 02:07:26,983 - INFO - --- [Step 14: 视觉感知] ---
+2026-01-13 02:07:29,503 - INFO - 观测结果: ['name=white, dist=0.15m, angle=1.8°']
+2026-01-13 02:07:29,509 - INFO - 目标丢失! 上次距离: 19.30m
+2026-01-13 02:07:29,612 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:07:31,015 - INFO - 执行代码:
+# 执行向右转30度搜索目标
+aw.turn(30)
+2026-01-13 02:07:32,397 - INFO - 执行完毕
+2026-01-13 02:07:32,400 - INFO - === Loop 15 ===
+2026-01-13 02:07:32,408 - INFO - --- [Step 15: 视觉感知] ---
+2026-01-13 02:07:34,767 - INFO - 观测结果: ['name=image, dist=0.41m, angle=-3.5°', 'name=trailer truck, dist=0.41m, angle=-3.5°', 'name=truck, dist=0.41m, angle=-3.5°', 'name=image, dist=0.41m, angle=19.1°']
+2026-01-13 02:07:34,772 - INFO - 目标锁定 (匹配 ['fire truck', 'truck', 'vehicle']): 0.41m
+2026-01-13 02:07:34,880 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-01-13 02:07:34,943 - INFO - 用户终止任务
